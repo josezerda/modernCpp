@@ -1,12 +1,22 @@
 #include <iostream>
-#include "math_utils.hpp"
+//#include "math_utils.hpp"
+#include <vector>
 
-int main() {
-    int x = 5, y = 7;
-    std::cout << "Sum: " << math_utils::add(x, y) << "\n";
+void generate_triangle()
+{
+    std::vector<int> data{1};   //defines a vector with a single element
+    for(auto number : data)
+    {
+        std::cout << number << " ";
+    }
+    std::cout << "\n";
+}
 
-    std::vector<int> nums = {1, 2, 3, 4, 5};
-    std::cout << "Average: " << math_utils::average(nums) << "\n";
+int main() 
+{
+    int x{42};
+    generate_triangle();
+    std::cout << "x: " << x << "\n";
 
     return 0;
 }
